@@ -112,7 +112,7 @@ function escapeHtml(string $value): string
         <div class="col-12 col-md-10 col-lg-9 mx-auto">
 
             <h2 class="text-center mb-4">
-                <b>Interview Questions</b>
+                <b>Question Bank</b>
             </h2>
 
           
